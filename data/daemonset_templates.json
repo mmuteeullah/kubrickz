@@ -1,0 +1,226 @@
+[
+  {
+    "name": "kube-proxy",
+    "namespace": "kube-system",
+    "cpu_request": "100m",
+    "memory_request": "128Mi",
+    "description": "Kubernetes network proxy - maintains network rules on nodes",
+    "category": "system"
+  },
+  {
+    "name": "fluentd",
+    "namespace": "kube-system",
+    "cpu_request": "100m",
+    "memory_request": "200Mi",
+    "description": "Log collection and forwarding agent",
+    "category": "logging"
+  },
+  {
+    "name": "fluent-bit",
+    "namespace": "kube-system",
+    "cpu_request": "50m",
+    "memory_request": "64Mi",
+    "description": "Lightweight log processor and forwarder",
+    "category": "logging"
+  },
+  {
+    "name": "filebeat",
+    "namespace": "kube-system",
+    "cpu_request": "100m",
+    "memory_request": "128Mi",
+    "description": "Elastic Beats log shipper",
+    "category": "logging"
+  },
+  {
+    "name": "datadog-agent",
+    "namespace": "datadog",
+    "cpu_request": "200m",
+    "memory_request": "256Mi",
+    "description": "Datadog monitoring and APM agent",
+    "category": "monitoring"
+  },
+  {
+    "name": "newrelic-infrastructure",
+    "namespace": "newrelic",
+    "cpu_request": "100m",
+    "memory_request": "150Mi",
+    "description": "New Relic infrastructure monitoring agent",
+    "category": "monitoring"
+  },
+  {
+    "name": "node-exporter",
+    "namespace": "monitoring",
+    "cpu_request": "100m",
+    "memory_request": "64Mi",
+    "description": "Prometheus node metrics exporter",
+    "category": "monitoring"
+  },
+  {
+    "name": "prometheus-node-exporter",
+    "namespace": "prometheus",
+    "cpu_request": "100m",
+    "memory_request": "64Mi",
+    "description": "Prometheus metrics exporter for hardware and OS metrics",
+    "category": "monitoring"
+  },
+  {
+    "name": "calico-node",
+    "namespace": "kube-system",
+    "cpu_request": "250m",
+    "memory_request": "256Mi",
+    "description": "Calico CNI networking and network policy agent",
+    "category": "networking"
+  },
+  {
+    "name": "cilium-agent",
+    "namespace": "kube-system",
+    "cpu_request": "100m",
+    "memory_request": "256Mi",
+    "description": "Cilium eBPF-based networking, security, and observability",
+    "category": "networking"
+  },
+  {
+    "name": "weave-net",
+    "namespace": "kube-system",
+    "cpu_request": "50m",
+    "memory_request": "128Mi",
+    "description": "Weave Net CNI plugin",
+    "category": "networking"
+  },
+  {
+    "name": "flannel",
+    "namespace": "kube-system",
+    "cpu_request": "100m",
+    "memory_request": "64Mi",
+    "description": "Flannel CNI networking",
+    "category": "networking"
+  },
+  {
+    "name": "csi-node-driver",
+    "namespace": "kube-system",
+    "cpu_request": "10m",
+    "memory_request": "32Mi",
+    "description": "CSI node driver for persistent volumes",
+    "category": "storage"
+  },
+  {
+    "name": "gce-pd-csi-node",
+    "namespace": "kube-system",
+    "cpu_request": "10m",
+    "memory_request": "32Mi",
+    "description": "GCE Persistent Disk CSI driver",
+    "category": "gcp"
+  },
+  {
+    "name": "gke-metadata-server",
+    "namespace": "kube-system",
+    "cpu_request": "100m",
+    "memory_request": "100Mi",
+    "description": "GKE Workload Identity metadata server",
+    "category": "gcp"
+  },
+  {
+    "name": "gke-metrics-agent",
+    "namespace": "kube-system",
+    "cpu_request": "50m",
+    "memory_request": "100Mi",
+    "description": "GKE metrics collection agent",
+    "category": "gcp"
+  },
+  {
+    "name": "pdcsi-node",
+    "namespace": "kube-system",
+    "cpu_request": "10m",
+    "memory_request": "32Mi",
+    "description": "GCP Persistent Disk CSI node driver",
+    "category": "gcp"
+  },
+  {
+    "name": "aws-node",
+    "namespace": "kube-system",
+    "cpu_request": "25m",
+    "memory_request": "64Mi",
+    "description": "AWS VPC CNI plugin for pod networking",
+    "category": "aws"
+  },
+  {
+    "name": "ebs-csi-node",
+    "namespace": "kube-system",
+    "cpu_request": "10m",
+    "memory_request": "40Mi",
+    "description": "AWS EBS CSI driver for persistent volumes",
+    "category": "aws"
+  },
+  {
+    "name": "efs-csi-node",
+    "namespace": "kube-system",
+    "cpu_request": "10m",
+    "memory_request": "40Mi",
+    "description": "AWS EFS CSI driver for shared file storage",
+    "category": "aws"
+  },
+  {
+    "name": "azure-cni",
+    "namespace": "kube-system",
+    "cpu_request": "100m",
+    "memory_request": "128Mi",
+    "description": "Azure CNI networking plugin",
+    "category": "azure"
+  },
+  {
+    "name": "azuredisk-csi-node",
+    "namespace": "kube-system",
+    "cpu_request": "10m",
+    "memory_request": "40Mi",
+    "description": "Azure Disk CSI driver",
+    "category": "azure"
+  },
+  {
+    "name": "azurefile-csi-node",
+    "namespace": "kube-system",
+    "cpu_request": "10m",
+    "memory_request": "40Mi",
+    "description": "Azure File CSI driver",
+    "category": "azure"
+  },
+  {
+    "name": "nvidia-device-plugin",
+    "namespace": "kube-system",
+    "cpu_request": "50m",
+    "memory_request": "100Mi",
+    "description": "NVIDIA GPU device plugin for Kubernetes",
+    "category": "gpu"
+  },
+  {
+    "name": "dcgm-exporter",
+    "namespace": "gpu-operator",
+    "cpu_request": "100m",
+    "memory_request": "128Mi",
+    "description": "NVIDIA DCGM exporter for GPU metrics",
+    "category": "gpu"
+  },
+  {
+    "name": "falco",
+    "namespace": "falco",
+    "cpu_request": "100m",
+    "memory_request": "512Mi",
+    "description": "Runtime security and threat detection",
+    "category": "security"
+  },
+  {
+    "name": "twistlock-defender",
+    "namespace": "twistlock",
+    "cpu_request": "256m",
+    "memory_request": "512Mi",
+    "description": "Prisma Cloud container security agent",
+    "category": "security"
+  },
+  {
+    "name": "aqua-enforcer",
+    "namespace": "aqua",
+    "cpu_request": "100m",
+    "memory_request": "256Mi",
+    "description": "Aqua Security runtime protection",
+    "category": "security"
+  }
+]

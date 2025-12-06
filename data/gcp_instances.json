@@ -1,0 +1,497 @@
+[
+  {
+    "name": "e2-micro",
+    "family": "e2",
+    "vcpu": 0.25,
+    "memory_gb": 1,
+    "max_pods": 8
+  },
+  {
+    "name": "e2-small",
+    "family": "e2",
+    "vcpu": 0.5,
+    "memory_gb": 2,
+    "max_pods": 16
+  },
+  {
+    "name": "e2-medium",
+    "family": "e2",
+    "vcpu": 1,
+    "memory_gb": 4,
+    "max_pods": 32
+  },
+  {
+    "name": "e2-standard-2",
+    "family": "e2",
+    "vcpu": 2,
+    "memory_gb": 8,
+    "max_pods": 32
+  },
+  {
+    "name": "e2-standard-4",
+    "family": "e2",
+    "vcpu": 4,
+    "memory_gb": 16,
+    "max_pods": 64
+  },
+  {
+    "name": "e2-standard-8",
+    "family": "e2",
+    "vcpu": 8,
+    "memory_gb": 32,
+    "max_pods": 110
+  },
+  {
+    "name": "e2-standard-16",
+    "family": "e2",
+    "vcpu": 16,
+    "memory_gb": 64,
+    "max_pods": 110
+  },
+  {
+    "name": "e2-standard-32",
+    "family": "e2",
+    "vcpu": 32,
+    "memory_gb": 128,
+    "max_pods": 110
+  },
+  {
+    "name": "e2-highmem-2",
+    "family": "e2",
+    "vcpu": 2,
+    "memory_gb": 16,
+    "max_pods": 32
+  },
+  {
+    "name": "e2-highmem-4",
+    "family": "e2",
+    "vcpu": 4,
+    "memory_gb": 32,
+    "max_pods": 64
+  },
+  {
+    "name": "e2-highmem-8",
+    "family": "e2",
+    "vcpu": 8,
+    "memory_gb": 64,
+    "max_pods": 110
+  },
+  {
+    "name": "e2-highmem-16",
+    "family": "e2",
+    "vcpu": 16,
+    "memory_gb": 128,
+    "max_pods": 110
+  },
+  {
+    "name": "e2-highcpu-2",
+    "family": "e2",
+    "vcpu": 2,
+    "memory_gb": 2,
+    "max_pods": 32
+  },
+  {
+    "name": "e2-highcpu-4",
+    "family": "e2",
+    "vcpu": 4,
+    "memory_gb": 4,
+    "max_pods": 64
+  },
+  {
+    "name": "e2-highcpu-8",
+    "family": "e2",
+    "vcpu": 8,
+    "memory_gb": 8,
+    "max_pods": 110
+  },
+  {
+    "name": "e2-highcpu-16",
+    "family": "e2",
+    "vcpu": 16,
+    "memory_gb": 16,
+    "max_pods": 110
+  },
+  {
+    "name": "n2-standard-2",
+    "family": "n2",
+    "vcpu": 2,
+    "memory_gb": 8,
+    "max_pods": 32
+  },
+  {
+    "name": "n2-standard-4",
+    "family": "n2",
+    "vcpu": 4,
+    "memory_gb": 16,
+    "max_pods": 64
+  },
+  {
+    "name": "n2-standard-8",
+    "family": "n2",
+    "vcpu": 8,
+    "memory_gb": 32,
+    "max_pods": 110
+  },
+  {
+    "name": "n2-standard-16",
+    "family": "n2",
+    "vcpu": 16,
+    "memory_gb": 64,
+    "max_pods": 110
+  },
+  {
+    "name": "n2-standard-32",
+    "family": "n2",
+    "vcpu": 32,
+    "memory_gb": 128,
+    "max_pods": 110
+  },
+  {
+    "name": "n2-standard-48",
+    "family": "n2",
+    "vcpu": 48,
+    "memory_gb": 192,
+    "max_pods": 110
+  },
+  {
+    "name": "n2-standard-64",
+    "family": "n2",
+    "vcpu": 64,
+    "memory_gb": 256,
+    "max_pods": 110
+  },
+  {
+    "name": "n2-standard-80",
+    "family": "n2",
+    "vcpu": 80,
+    "memory_gb": 320,
+    "max_pods": 110
+  },
+  {
+    "name": "n2-standard-96",
+    "family": "n2",
+    "vcpu": 96,
+    "memory_gb": 384,
+    "max_pods": 110
+  },
+  {
+    "name": "n2-standard-128",
+    "family": "n2",
+    "vcpu": 128,
+    "memory_gb": 512,
+    "max_pods": 110
+  },
+  {
+    "name": "n2-highmem-2",
+    "family": "n2",
+    "vcpu": 2,
+    "memory_gb": 16,
+    "max_pods": 32
+  },
+  {
+    "name": "n2-highmem-4",
+    "family": "n2",
+    "vcpu": 4,
+    "memory_gb": 32,
+    "max_pods": 64
+  },
+  {
+    "name": "n2-highmem-8",
+    "family": "n2",
+    "vcpu": 8,
+    "memory_gb": 64,
+    "max_pods": 110
+  },
+  {
+    "name": "n2-highmem-16",
+    "family": "n2",
+    "vcpu": 16,
+    "memory_gb": 128,
+    "max_pods": 110
+  },
+  {
+    "name": "n2-highmem-32",
+    "family": "n2",
+    "vcpu": 32,
+    "memory_gb": 256,
+    "max_pods": 110
+  },
+  {
+    "name": "n2-highmem-48",
+    "family": "n2",
+    "vcpu": 48,
+    "memory_gb": 384,
+    "max_pods": 110
+  },
+  {
+    "name": "n2-highmem-64",
+    "family": "n2",
+    "vcpu": 64,
+    "memory_gb": 512,
+    "max_pods": 110
+  },
+  {
+    "name": "n2-highmem-80",
+    "family": "n2",
+    "vcpu": 80,
+    "memory_gb": 640,
+    "max_pods": 110
+  },
+  {
+    "name": "n2-highmem-96",
+    "family": "n2",
+    "vcpu": 96,
+    "memory_gb": 768,
+    "max_pods": 110
+  },
+  {
+    "name": "n2-highmem-128",
+    "family": "n2",
+    "vcpu": 128,
+    "memory_gb": 864,
+    "max_pods": 110
+  },
+  {
+    "name": "n2-highcpu-2",
+    "family": "n2",
+    "vcpu": 2,
+    "memory_gb": 2,
+    "max_pods": 32
+  },
+  {
+    "name": "n2-highcpu-4",
+    "family": "n2",
+    "vcpu": 4,
+    "memory_gb": 4,
+    "max_pods": 64
+  },
+  {
+    "name": "n2-highcpu-8",
+    "family": "n2",
+    "vcpu": 8,
+    "memory_gb": 8,
+    "max_pods": 110
+  },
+  {
+    "name": "n2-highcpu-16",
+    "family": "n2",
+    "vcpu": 16,
+    "memory_gb": 16,
+    "max_pods": 110
+  },
+  {
+    "name": "n2-highcpu-32",
+    "family": "n2",
+    "vcpu": 32,
+    "memory_gb": 32,
+    "max_pods": 110
+  },
+  {
+    "name": "n2-highcpu-48",
+    "family": "n2",
+    "vcpu": 48,
+    "memory_gb": 48,
+    "max_pods": 110
+  },
+  {
+    "name": "n2-highcpu-64",
+    "family": "n2",
+    "vcpu": 64,
+    "memory_gb": 64,
+    "max_pods": 110
+  },
+  {
+    "name": "n2-highcpu-80",
+    "family": "n2",
+    "vcpu": 80,
+    "memory_gb": 80,
+    "max_pods": 110
+  },
+  {
+    "name": "n2-highcpu-96",
+    "family": "n2",
+    "vcpu": 96,
+    "memory_gb": 96,
+    "max_pods": 110
+  },
+  {
+    "name": "n2d-standard-2",
+    "family": "n2d",
+    "vcpu": 2,
+    "memory_gb": 8,
+    "max_pods": 32
+  },
+  {
+    "name": "n2d-standard-4",
+    "family": "n2d",
+    "vcpu": 4,
+    "memory_gb": 16,
+    "max_pods": 64
+  },
+  {
+    "name": "n2d-standard-8",
+    "family": "n2d",
+    "vcpu": 8,
+    "memory_gb": 32,
+    "max_pods": 110
+  },
+  {
+    "name": "n2d-standard-16",
+    "family": "n2d",
+    "vcpu": 16,
+    "memory_gb": 64,
+    "max_pods": 110
+  },
+  {
+    "name": "n2d-standard-32",
+    "family": "n2d",
+    "vcpu": 32,
+    "memory_gb": 128,
+    "max_pods": 110
+  },
+  {
+    "name": "n2d-standard-48",
+    "family": "n2d",
+    "vcpu": 48,
+    "memory_gb": 192,
+    "max_pods": 110
+  },
+  {
+    "name": "n2d-standard-64",
+    "family": "n2d",
+    "vcpu": 64,
+    "memory_gb": 256,
+    "max_pods": 110
+  },
+  {
+    "name": "n2d-standard-80",
+    "family": "n2d",
+    "vcpu": 80,
+    "memory_gb": 320,
+    "max_pods": 110
+  },
+  {
+    "name": "n2d-standard-96",
+    "family": "n2d",
+    "vcpu": 96,
+    "memory_gb": 384,
+    "max_pods": 110
+  },
+  {
+    "name": "n2d-standard-128",
+    "family": "n2d",
+    "vcpu": 128,
+    "memory_gb": 512,
+    "max_pods": 110
+  },
+  {
+    "name": "n2d-standard-224",
+    "family": "n2d",
+    "vcpu": 224,
+    "memory_gb": 896,
+    "max_pods": 110
+  },
+  {
+    "name": "c2-standard-4",
+    "family": "c2",
+    "vcpu": 4,
+    "memory_gb": 16,
+    "max_pods": 64
+  },
+  {
+    "name": "c2-standard-8",
+    "family": "c2",
+    "vcpu": 8,
+    "memory_gb": 32,
+    "max_pods": 110
+  },
+  {
+    "name": "c2-standard-16",
+    "family": "c2",
+    "vcpu": 16,
+    "memory_gb": 64,
+    "max_pods": 110
+  },
+  {
+    "name": "c2-standard-30",
+    "family": "c2",
+    "vcpu": 30,
+    "memory_gb": 120,
+    "max_pods": 110
+  },
+  {
+    "name": "c2-standard-60",
+    "family": "c2",
+    "vcpu": 60,
+    "memory_gb": 240,
+    "max_pods": 110
+  },
+  {
+    "name": "m1-ultramem-40",
+    "family": "m1",
+    "vcpu": 40,
+    "memory_gb": 961,
+    "max_pods": 110
+  },
+  {
+    "name": "m1-ultramem-80",
+    "family": "m1",
+    "vcpu": 80,
+    "memory_gb": 1922,
+    "max_pods": 110
+  },
+  {
+    "name": "m1-ultramem-160",
+    "family": "m1",
+    "vcpu": 160,
+    "memory_gb": 3844,
+    "max_pods": 110
+  },
+  {
+    "name": "m1-megamem-96",
+    "family": "m1",
+    "vcpu": 96,
+    "memory_gb": 1433,
+    "max_pods": 110
+  },
+  {
+    "name": "a2-highgpu-1g",
+    "family": "a2",
+    "vcpu": 12,
+    "memory_gb": 85,
+    "gpu": {"type": "nvidia-a100", "count": 1},
+    "max_pods": 110
+  },
+  {
+    "name": "a2-highgpu-2g",
+    "family": "a2",
+    "vcpu": 24,
+    "memory_gb": 170,
+    "gpu": {"type": "nvidia-a100", "count": 2},
+    "max_pods": 110
+  },
+  {
+    "name": "a2-highgpu-4g",
+    "family": "a2",
+    "vcpu": 48,
+    "memory_gb": 340,
+    "gpu": {"type": "nvidia-a100", "count": 4},
+    "max_pods": 110
+  },
+  {
+    "name": "a2-highgpu-8g",
+    "family": "a2",
+    "vcpu": 96,
+    "memory_gb": 680,
+    "gpu": {"type": "nvidia-a100", "count": 8},
+    "max_pods": 110
+  },
+  {
+    "name": "a2-megagpu-16g",
+    "family": "a2",
+    "vcpu": 96,
+    "memory_gb": 1360,
+    "gpu": {"type": "nvidia-a100", "count": 16},
+    "max_pods": 110
+  }
+]
